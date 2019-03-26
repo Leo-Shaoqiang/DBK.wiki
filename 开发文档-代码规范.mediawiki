@@ -1,5 +1,5 @@
-一、UI框架及css预处理器选择
-1、PC端Vue项目UI框架：ElementUI（优先）、iView
+一、UI框架及css预处理器选择 <br/>
+1、PC端Vue项目UI框架：ElementUI（优先）、iView 
 2、移动端Vue项目UI框架：mint-ui（优先）、vant
 3、sass/scss、less、stylus     ?????
 推荐less：less相对比sass更简洁，而stylus的语法灵活性开放性过大，不利于团队协作开发。
